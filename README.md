@@ -16,13 +16,7 @@
 
 ---
 
-```yaml
-whoami:
-  role: "2nd-Year Computer Engineering Student @ Trabzon University"
-  experience: "IT Intern @ Fibabanka (Oracle DB & Fraud Workflows)"
-  venture: "Founder @ Arka Kanat (56K+ Motorsport Media & Automation)"
-  focus: ["Low-Latency Systems", "Relational Data Engines", "Full-Stack Architecture"]
-```
+Computer Engineering student at Trabzon University. Previously an IT intern at **Fibabanka** (Oracle DB & fraud workflows) and founder of **Arka Kanat** (56K+ motorsport media & automation).
 
 ### Featured Systems
 
@@ -63,8 +57,4 @@ whoami:
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=semih-aydin&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d6&icon_color=58a6ff" height="165" alt="GitHub Stats" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=semih-aydin&hide_border=true&background=0d1117&stroke=30363d&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d6&dates=8b949e" height="165" alt="GitHub Streak" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=semih-aydin&bg_color=0d1117&color=8b949e&line=58a6ff&point=f0f6fc&area=true&hide_border=true" width="100%" alt="Activity Graph" />
 </div>
